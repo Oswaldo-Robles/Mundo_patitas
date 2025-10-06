@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+
+    "rootDir": "./src",
+    // Carpeta de entrada
+    "outDir": "./public/js",
+
+    "module": "commonjs",
+    "target": "esnext",
+    "types": [],
+    "strict": true,
+
+  }
+}
