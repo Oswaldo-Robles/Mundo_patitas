@@ -1,4 +1,4 @@
-import { Cus17Service } from "../features/cus17/service";
+import { Cus17Service } from "../features/cus17/service.js";
 
 const service = new Cus17Service();
 
