@@ -5,7 +5,7 @@
     // Carpeta de entrada
     "outDir": "./public/js",
 
-    "module": "commonjs",
+    "module": "es2020",
     "target": "esnext",
     "types": [],
     "strict": true,
