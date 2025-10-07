@@ -3,3 +3,32 @@
     padding: 0;
     box-sizing: border-box;
 }
+
+
+#btnGenerarDevolucion {
+  background: linear-gradient(135deg, #6e6d6c, #4e4d4c);
+  color: #fff;
+  border: none;
+  padding: 12px 28px;
+  font-size: 16px;
+  font-weight: 500;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+}
+
+#btnGenerarDevolucion:hover {
+  background: linear-gradient(135deg, #5f5e5d, #3f3e3d);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.2);
+}
+
+#btnGenerarDevolucion:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+}
+
+#btnGenerarDevolucion i {
+  font-size: 18px;
+}
